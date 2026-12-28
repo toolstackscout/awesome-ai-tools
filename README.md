@@ -6,6 +6,7 @@ A curated list of AI tools we actually tested — for marketers, founders and cr
 - ChatGPT
 - Claude
 - Jasper
+- Sofia
 
 ## SEO & Research
 - Surfer SEO
