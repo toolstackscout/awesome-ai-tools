@@ -11,6 +11,7 @@ A curated list of AI tools we actually tested — for marketers, founders and cr
 - Surfer SEO
 - Frase
 - Ahrefs
+- Altworthy MCP
 
 ## Image & Design
 - Midjourney
